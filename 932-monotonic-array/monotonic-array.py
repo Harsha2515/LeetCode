@@ -12,7 +12,4 @@ class Solution:
                     return False
             return True
         
-        if inc(nums) or dec(nums):
-            return True
-        else:
-            return False
+        return inc(nums) or dec(nums)
